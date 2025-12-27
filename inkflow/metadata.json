@@ -1,0 +1,8 @@
+
+{
+  "name": "InkFlow",
+  "description": "Specialized CRM for tattoo artists focusing on inquiry filtering, traffic light approvals, smart scheduling, and healing tracking.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
